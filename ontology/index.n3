@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/morelia-spilota> a eco:HerpetofaunaSpecimen ;
+    dct:title "Carpet python" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/morelia-spilota#taxon> .

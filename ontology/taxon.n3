@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/morelia-spilota> a eco:HerpetofaunaSpecimen ;
+    dct:title "Carpet python" ;
+    dwc:scientificName "Morelia spilota" ;
+    dwc:vernacularName "Carpet python" ;
+    dwc:order "Squamata" ;
+    dwc:family "Pythonidae" ;
+    eco:bodyPlan "snake" ;
+    eco:bodyLengthM "2.0"^^xsd:decimal ;
+    eco:adultMassKg "3.5"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.05"^^xsd:decimal ;
+    eco:safeDistanceM "30.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/morelia-spilota#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/morelia-spilota#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/morelia-spilota#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/morelia-spilota#socket_inspect> .
