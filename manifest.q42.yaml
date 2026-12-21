@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/morelia-spilota-pbr.10d"
   gtop_q42: "dist/morelia-spilota-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:10b4a3da0adc3a98603a6d33942dc1c86ab05edfcb73cbd23ebe708db18b3f98"
+  pre_upgrade_sha256: "10b4a3da0adc3a98603a6d33942dc1c86ab05edfcb73cbd23ebe708db18b3f98"
